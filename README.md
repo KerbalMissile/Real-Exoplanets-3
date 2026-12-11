@@ -13,6 +13,10 @@ Planned Systems:
 
 Currently it is scaled **only** to the stock system. A future update will bring Sol support.
 
+**Credits:**
+
+Jacob (on Discord), for making / fixing the stars.
+
 **License:**
 
 REX III is licensed under the GPL-v3.0 license.
