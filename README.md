@@ -11,8 +11,6 @@ Planned Systems:
 
 - Alpha Centauri
 
-Currently it is scaled **only** to the stock system. A future update will bring Sol support.
-
 **Compatible Mods:**
 
 - Scatterer
@@ -20,6 +18,7 @@ Currently it is scaled **only** to the stock system. A future update will bring 
 - Parallax
 - Firefly
 - StellarEffects
+- Sol (Quarter and Real scale)
 
 **Credits:**
 
