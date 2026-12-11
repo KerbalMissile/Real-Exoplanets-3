@@ -1,4 +1,4 @@
-eal Exoplanets 3 (REX III) is a remake and continuation of REX II from the ground up. Currently two small systems have been added (see below). In the future systems from REX II and REX will be added.
+Real Exoplanets 3 (REX III) is a remake and continuation of REX II from the ground up. Currently two small systems have been added (see below). In the future systems from REX II and REX will be added.
 
 **Systems:**
 
