@@ -13,6 +13,14 @@ Planned Systems:
 
 Currently it is scaled **only** to the stock system. A future update will bring Sol support.
 
+**Compatible Mods:**
+
+- Scatterer
+- EVE v5 (TVC)
+- Parallax
+- Firefly
+- StellarEffects
+
 **Credits:**
 
 Jacob (on Discord), for making / fixing the stars.
